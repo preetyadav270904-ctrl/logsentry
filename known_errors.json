@@ -1,0 +1,8 @@
+{
+  "ignore_patterns": [
+    "HTTP/1\\.1\" 404",
+    "favicon\\.ico",
+    "ELB-HealthChecker",
+    "level=debug"
+  ]
+}
