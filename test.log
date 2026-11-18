@@ -1,0 +1,22 @@
+127.0.0.1 - - [16/Nov/2026:14:30:00 +0000] "GET /favicon.ico HTTP/1.1" 404 
+time="2026-11-16T14:31:00Z" level=debug msg="Database ping successful" 
+10.0.0.5 - - [16/Nov/2026:14:32:00 +0000] "GET / HTTP/1.1" 200 - "-" "ELB-HealthChecker/2.0" 
+time="2026-11-16T14:31:00Z" level=debug msg="Database ping successful" 
+10.0.0.5 - - [16/Nov/2026:14:32:00 +0000] "GET / HTTP/1.1" 200 - "-" "ELB-HealthChecker/2.0" 
+2026/11/16 14:33:00 [emerg] 12345#0: *12 open() "/var/www/html/missing" failed (2: No such file or directory) 
+Exception in thread "main" java.lang.OutOfMemoryError: Java heap space 
+2026/11/16 14:33:00 [emerg] 12345#0: *12 open() "/var/www/html/missing" failed (2: No such file or directory) 
+2026/11/16 14:33:03 [emerg] 99999#0: *12 open() "/var/www/html/missing" failed (2: No such file or directory) 
+2026/11/16 14:33:00 [emerg] 12345#0: *12 open() "/var/www/html/missing" failed (2: No such file or directory) 
+2026/11/16 14:33:00 [emerg] 12345#0: *12 open() "/var/www/html/missing" failed (2: No such file or directory) 
+2026/11/16 14:33:00 [emerg] 12345#0: *12 open() "/var/www/html/missing" failed (2: No such file or directory) 
+2026/11/16 14:33:00 [emerg] 12345#0: *12 open() "/var/www/html/missing" failed (2: No such file or directory) 
+2026/11/16 14:33:00 [emerg] 12345#0: *12 open() "/var/www/html/missing" failed (2: No such file or directory) 
+2026/11/16 14:33:00 [emerg] 12345#0: *12 open() "/var/www/html/missing" failed (2: No such file or directory) 
+2026/11/16 14:33:00 [emerg] 12345#0: *12 open() "/var/www/html/missing" failed (2: No such file or directory) 
+2026/11/16 14:33:00 [emerg] 12345#0: *12 open() "/var/www/html/missing" failed (2: No such file or directory) 
+2026/11/16 14:33:00 [emerg] 12345#0: *12 open() "/var/www/html/missing" failed (2: No such file or directory) 
+2026/11/16 14:33:00 [emerg] 12345#0: *12 open() "/var/www/html/missing" failed (2: No such file or directory) 
+2026/11/16 14:33:00 [emerg] 12345#0: *12 open() "/var/www/html/missing" failed (2: No such file or directory) 
+2026/11/16 14:33:00 [emerg] 12345#0: *12 open() \" "/var/www/html/missing\ failed (2: No such file or directory) 
+2026/11/16 14:35:22 [crit] 12345#0: *18 upstream SSL handshake timed out while SSL handshaking to upstream, client: 203.0.113.42, server: secure.example.com, request: \" GET /login "HTTP/1.1\ 
